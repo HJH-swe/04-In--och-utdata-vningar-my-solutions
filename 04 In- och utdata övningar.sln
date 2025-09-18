@@ -1,0 +1,79 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "01 Skriv ut tre heltal och deras summa", "01 Skriv ut tre heltal och deras summa\01 Skriv ut tre heltal och deras summa.csproj", "{BDAD9B1A-CD2C-4F69-A6C2-D2850E43984F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "02 Cirkel, radien in och mått ut", "02 Cirkel, radien in och mått ut\02 Cirkel, radien in och mått ut.csproj", "{5431F0A1-DBF7-4A59-BF05-FC2D9ACB2869}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "03 Läs in information företag", "03 Läs in information företag\03 Läs in information företag.csproj", "{575651C8-5653-4542-B091-34B4755833FC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "04 Läs in två tal, talen mellan delbart med 5", "04 Läs in två tal, talen mellan delbart med 5\04 Läs in två tal, talen mellan delbart med 5.csproj", "{8548E500-2FED-425B-B7AF-B27476241842}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "05 Läs in två tal och skriv det största", "05 Läs in två tal och skriv det största\05 Läs in två tal och skriv det största.csproj", "{5CF8A899-E7DD-4DB9-8839-4EE6240AC7F6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "06 Läs in koefficienter och lös ekvation", "06 Läs in koefficienter och lös ekvation\06 Läs in koefficienter och lös ekvation.csproj", "{FEA68F2F-F4FF-40BE-B67D-DB77069F099F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "07 Läs in två tal och skriv ut summan", "07 Läs in två tal och skriv ut summan\07 Läs in två tal och skriv ut summan.csproj", "{C41ECBAE-EF8E-487E-9B60-313A128FD4F6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "08 Läs in ett heltal, skriv ut 1 till n", "08 Läs in ett heltal, skriv ut 1 till n\08 Läs in ett heltal, skriv ut 1 till n.csproj", "{3BCA1DE5-3C95-40C3-9FCC-1700CE1691F4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "09 Skriv ut Fibonacciserien", "09 Skriv ut Fibonacciserien\09 Skriv ut Fibonacciserien.csproj", "{46673B97-9B39-44D8-B534-4C13FD067B0C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "10 Beräkna summan av bråkdelssekvens", "10 Beräkna summan av bråkdelssekvens\10 Beräkna summan av bråkdelssekvens.csproj", "{03D26809-982F-4A03-A5BD-1156948C70BB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BDAD9B1A-CD2C-4F69-A6C2-D2850E43984F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDAD9B1A-CD2C-4F69-A6C2-D2850E43984F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDAD9B1A-CD2C-4F69-A6C2-D2850E43984F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDAD9B1A-CD2C-4F69-A6C2-D2850E43984F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5431F0A1-DBF7-4A59-BF05-FC2D9ACB2869}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5431F0A1-DBF7-4A59-BF05-FC2D9ACB2869}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5431F0A1-DBF7-4A59-BF05-FC2D9ACB2869}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5431F0A1-DBF7-4A59-BF05-FC2D9ACB2869}.Release|Any CPU.Build.0 = Release|Any CPU
+		{575651C8-5653-4542-B091-34B4755833FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{575651C8-5653-4542-B091-34B4755833FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{575651C8-5653-4542-B091-34B4755833FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{575651C8-5653-4542-B091-34B4755833FC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8548E500-2FED-425B-B7AF-B27476241842}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8548E500-2FED-425B-B7AF-B27476241842}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8548E500-2FED-425B-B7AF-B27476241842}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8548E500-2FED-425B-B7AF-B27476241842}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5CF8A899-E7DD-4DB9-8839-4EE6240AC7F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5CF8A899-E7DD-4DB9-8839-4EE6240AC7F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5CF8A899-E7DD-4DB9-8839-4EE6240AC7F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5CF8A899-E7DD-4DB9-8839-4EE6240AC7F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FEA68F2F-F4FF-40BE-B67D-DB77069F099F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FEA68F2F-F4FF-40BE-B67D-DB77069F099F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FEA68F2F-F4FF-40BE-B67D-DB77069F099F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FEA68F2F-F4FF-40BE-B67D-DB77069F099F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C41ECBAE-EF8E-487E-9B60-313A128FD4F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C41ECBAE-EF8E-487E-9B60-313A128FD4F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C41ECBAE-EF8E-487E-9B60-313A128FD4F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C41ECBAE-EF8E-487E-9B60-313A128FD4F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3BCA1DE5-3C95-40C3-9FCC-1700CE1691F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3BCA1DE5-3C95-40C3-9FCC-1700CE1691F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3BCA1DE5-3C95-40C3-9FCC-1700CE1691F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3BCA1DE5-3C95-40C3-9FCC-1700CE1691F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46673B97-9B39-44D8-B534-4C13FD067B0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46673B97-9B39-44D8-B534-4C13FD067B0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46673B97-9B39-44D8-B534-4C13FD067B0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46673B97-9B39-44D8-B534-4C13FD067B0C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03D26809-982F-4A03-A5BD-1156948C70BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03D26809-982F-4A03-A5BD-1156948C70BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03D26809-982F-4A03-A5BD-1156948C70BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03D26809-982F-4A03-A5BD-1156948C70BB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BEDFFFA4-9C73-4AE8-8710-B20302A1CE41}
+	EndGlobalSection
+EndGlobal
